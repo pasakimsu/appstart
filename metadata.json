@@ -1,0 +1,6 @@
+{
+  "name": "부조금 스마트 노트",
+  "description": "경조사 축의금/조의금 편리하게 기록·관리하고, AI 적정 부조금 계산 및 마음을 전하는 메시지 추천까지 지원하는 스마트 부조금 관리 장부",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
